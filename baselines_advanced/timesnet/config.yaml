@@ -1,0 +1,30 @@
+# TimesNet (FFT 周期 + 2D Inception)
+exp_name: timesnet
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: TimesNet
+  params:
+    d_model: 64
+    d_ff: 64
+    e_layers: 2
+    top_k: 2
+    dropout: 0.1
+train:
+  epochs: 30
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: false      # FFT 周期检测，fp16 数值不稳，固定 fp32 训练
+  grad_clip: 5.0
+  log_interval: 200
+  max_train_batches: -1
+  max_val_batches: -1
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

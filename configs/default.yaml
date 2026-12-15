@@ -1,0 +1,27 @@
+paths:
+  chengdu_preprocessed_dir: ./data/preprocessed_chengdu_tin12
+  paris_preprocessed_dir: ./data/preprocessed_data
+  lcz_tif_path: ./data/LCZ_data/lcz_probability_v3.tif
+  dem_tif_path: ./data/DEM/SRTM_China_250m.tif
+  checkpoint_dir: ./checkpoints/default
+  output_dir: ./outputs/default
+model:
+  tin: 12
+  tout: 6
+  d_model: 192
+  nhead: 6
+  ffn_dim: 384
+  num_fusion_layers: 4
+  num_encoder_layers: 6
+  lcz_mode: patch3x3
+  output_head_mode: cross_attn
+  output_mlp_residual: true
+  output_predict_mode: delta
+  output_query_residual: false
+  output_kv_residual: false
+  use_meteo: true
+  use_lcz: true
+  use_dem: true
+  use_fusion: true
+  use_vertical_attention: true
+  use_output_head: true

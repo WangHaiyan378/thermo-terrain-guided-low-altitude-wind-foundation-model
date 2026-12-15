@@ -1,0 +1,192 @@
+{
+  "source_root": "/mnt/bn/ssd/why/wind/multi_model_unrar/multi_model",
+  "date": "2026-12-15",
+  "files": [
+    {
+      "file": "model.py",
+      "sha256": "508dd46c9f118da1bf1e51bf08e2d6a2862c1666d8987e7a4e7ca69e3baf1bdb",
+      "source_relative_path": "model.py",
+      "byte_identical": true
+    },
+    {
+      "file": "losses.py",
+      "sha256": "ccefd6d6e6bb72b9ac260143a3f2c1009148cc9f42d6f0b3e44b2dfa1bdb1631",
+      "source_relative_path": "losses.py",
+      "byte_identical": true
+    },
+    {
+      "file": "config.py",
+      "sha256": "3384f4131d35dc58896928f34e713900e3efc28edc1463ab6e9d0e290de7766f",
+      "source_relative_path": "config.py",
+      "byte_identical": true
+    },
+    {
+      "file": "train.py",
+      "sha256": "68cc2be13ab3902c77353a1a361d79bb1925d32b0b47c3b67537f9b94872347d",
+      "source_relative_path": "train.py",
+      "byte_identical": true
+    },
+    {
+      "file": "evaluate.py",
+      "sha256": "8897295d2ffdae66dffc12452138c90e4067f637ce84a461f39bf416449bd502",
+      "source_relative_path": "evaluate.py",
+      "byte_identical": true
+    },
+    {
+      "file": "preprocessed_dataset.py",
+      "sha256": "2273da8609ff265deaeb2ad885f2c2ec43241ce62ea948566cfd4895615ca098",
+      "source_relative_path": "preprocessed_dataset.py",
+      "byte_identical": true
+    },
+    {
+      "file": "preprocess_chengdu.py",
+      "sha256": "05fb5ca38ce95e2dba14d80cd7c00e8f9865e90f9cdaef42cb2e785a2eede06f",
+      "source_relative_path": "preprocess_chengdu.py",
+      "byte_identical": true
+    },
+    {
+      "file": "chengdu_dataset.py",
+      "sha256": "bc5502294158545b0f2b1bf200fd2b40af23f6afd7037cb6ba70b8d7a6913ff0",
+      "source_relative_path": "chengdu_dataset.py",
+      "byte_identical": true
+    },
+    {
+      "file": "temperature_loader.py",
+      "sha256": "25b64ff54b523e46d35e7af1d4bf2a78dcae2d315c1250eed61e33e8257324f9",
+      "source_relative_path": "temperature_loader.py",
+      "byte_identical": true
+    },
+    {
+      "file": "dem_loader.py",
+      "sha256": "b5ad56ef72648253dde9d7970aca1d35823d737975e7ceafff1176eadc4b19bb",
+      "source_relative_path": "dem_loader.py",
+      "byte_identical": true
+    },
+    {
+      "file": "utils.py",
+      "sha256": "3cc73d4b8db5cba5aaabb3e78416e3ceba61a3fa536c11895641f1420c494f22",
+      "source_relative_path": "utils.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines/models.py",
+      "sha256": "fdb2dcfe7a43b9c9f951b029ee222ff1bf54af87c816ce9dc880b56a825b20d6",
+      "source_relative_path": "baselines/models.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines/registry.py",
+      "sha256": "ecebc38788393ea47e3ae833f9daa4e8fe6acaf55d35339caf1b9595aeda17fc",
+      "source_relative_path": "baselines/registry.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines/common.py",
+      "sha256": "84b677b28bc2bcd4fbea0485578db88242b3f24aa886cca0912d61b89ec88500",
+      "source_relative_path": "baselines/common.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines/train.py",
+      "sha256": "ff3b4ab2ee3dca7d9903f336b2c65ceaec65bb191cb64ae940fffdbf86f4de27",
+      "source_relative_path": "baselines/train.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines/evaluate.py",
+      "sha256": "df1f543d31c7e53c9c7d6f289addc05b9515da660c34d5c836f7263a310302d3",
+      "source_relative_path": "baselines/evaluate.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines_advanced/models.py",
+      "sha256": "622849d0741915b227686bec85b19d2aed6c24d7e63bd95c52178dec989a6118",
+      "source_relative_path": "baselines_advanced/models.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines_advanced/registry.py",
+      "sha256": "b65ccfe85a5074818038a002f7d2fb92ee4197d8f3629a4d9c4011a6bdf274f3",
+      "source_relative_path": "baselines_advanced/registry.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines_advanced/common.py",
+      "sha256": "84b677b28bc2bcd4fbea0485578db88242b3f24aa886cca0912d61b89ec88500",
+      "source_relative_path": "baselines_advanced/common.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines_advanced/train.py",
+      "sha256": "e7e7e97e62d8e33e96d11085b570803d6fbb58e509f65cca44676d2317972aa8",
+      "source_relative_path": "baselines_advanced/train.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines_advanced/evaluate.py",
+      "sha256": "df1f543d31c7e53c9c7d6f289addc05b9515da660c34d5c836f7263a310302d3",
+      "source_relative_path": "baselines_advanced/evaluate.py",
+      "byte_identical": true
+    },
+    {
+      "file": "baselines_advanced/layers.py",
+      "sha256": "c53eb6aea27b7b5f76e19ceadc2607d7a5ed2c4dbd46aa18f1d256f92fdfb4d8",
+      "source_relative_path": "baselines_advanced/layers.py",
+      "byte_identical": true
+    },
+    {
+      "file": "finetune_region/eval_pretrained.py",
+      "sha256": "174883cd9a699f0a1659f8e08e0b18bf521b395e7f6c466c7927fbddb431f2fa",
+      "source_relative_path": "finetune_region/eval_pretrained.py",
+      "byte_identical": true
+    },
+    {
+      "file": "finetune_region/dataset.py",
+      "sha256": "170c8626dc98d134d9b7a284f79017ce71136698f8023cbb8ff6842d797a6002",
+      "source_relative_path": "finetune_region/dataset.py",
+      "byte_identical": true
+    },
+    {
+      "file": "finetune_region/evaluate.py",
+      "sha256": "f13a64ee7da2589d28bd4e90c4594450db90b5cd9af77d8efc9a6bd78c80ab9e",
+      "source_relative_path": "finetune_region/evaluate.py",
+      "byte_identical": true
+    },
+    {
+      "file": "finetune_region/finetune.py",
+      "sha256": "f6af668f2d35feb9dac2e1d040371a1125289981d2c902e9f58def7ad9f5ce51",
+      "source_relative_path": "finetune_region/finetune.py",
+      "byte_identical": true
+    },
+    {
+      "file": "evaluate_realdata.py",
+      "sha256": "6cfb8fa3e042fadf1259943c294006a25b3da12ed6ef15a5a9b56cf2ebbb7ef0",
+      "source_relative_path": "evaluate_realdata.py",
+      "byte_identical": true
+    },
+    {
+      "file": "eval_baseline_region.py",
+      "sha256": "9bf257916949c654f2b877c7b7c179ce6896e454397fb20b6456e854d4a0792d",
+      "source_relative_path": "eval_baseline_region.py",
+      "byte_identical": true
+    },
+    {
+      "file": "eval_realdata_baselines.py",
+      "sha256": "a207745456da473b586a62affa464e75fb3c218bb438e9613ffb6eb90f43ede8",
+      "source_relative_path": "eval_realdata_baselines.py",
+      "byte_identical": true
+    },
+    {
+      "file": "train_baseline_region.py",
+      "sha256": "de6e2303ebf8f62daadb62378a43e953618095a1cf04f0bfe0d490e21be69c98",
+      "source_relative_path": "train_baseline_region.py",
+      "byte_identical": true
+    },
+    {
+      "file": "compare_curves.py",
+      "sha256": "832bea5f414bc0c8778ede0c0edb716c89e3ba1c04bc83179ba9a66f8c22d102",
+      "source_relative_path": "compare_curves.py",
+      "byte_identical": true
+    }
+  ]
+}

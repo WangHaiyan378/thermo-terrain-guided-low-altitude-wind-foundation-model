@@ -1,0 +1,27 @@
+# N-BEATS (通用基堆叠)
+exp_name: nbeats
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: NBEATS
+  params:
+    hidden: 256
+    blocks: 3
+    layers: 4
+train:
+  epochs: 30
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: true
+  log_interval: 200
+  max_train_batches: -1
+  max_val_batches: -1
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

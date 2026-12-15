@@ -1,0 +1,15 @@
+# Naive 基线：持续性（未来=最后一个观测步）。无需训练。
+exp_name: persistence
+seed: 42
+data:
+  main_config: configs/default.yaml      # 复用主仓库 paths/data/model 形状
+model:
+  name: Persistence
+  params: {}
+train:
+  epochs: 0
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

@@ -1,0 +1,27 @@
+# N-HiTS (多率分层)
+exp_name: nhits
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: NHiTS
+  params:
+    hidden: 256
+    layers: 2
+    pools: [1, 2, 3]
+train:
+  epochs: 30
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: true
+  log_interval: 200
+  max_train_batches: -1
+  max_val_batches: -1
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

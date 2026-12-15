@@ -1,0 +1,26 @@
+# MLP 基线
+exp_name: mlp
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: MLP
+  params:
+    hidden_dim: 512
+    num_layers: 2
+    dropout: 0.1
+train:
+  epochs: 30
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: true
+  max_train_batches: 200
+  max_val_batches: 20
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

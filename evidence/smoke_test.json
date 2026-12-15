@@ -1,0 +1,21 @@
+{
+  "torch": "2.10.0+cu128",
+  "device": "cpu",
+  "output_shape": [
+    2,
+    3,
+    6,
+    2
+  ],
+  "finite_loss": 1.8433438539505005,
+  "branch_gradient_l1": {
+    "wind_encoder": 0.36674156598746777,
+    "meteo_encoder": 0.002714931444643298,
+    "terrain_encoder": 0.018327693070659734,
+    "fusion": 0.2145636905977839,
+    "encoder": 0.296990159959277,
+    "output_head": 11.585423477907476
+  },
+  "thermal_condition_effect": 0.0006013214588165283,
+  "status": "passed"
+}

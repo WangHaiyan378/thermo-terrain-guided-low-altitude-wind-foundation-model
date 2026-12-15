@@ -1,0 +1,162 @@
+[
+  {
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP/metrics_by_season.csv",
+    "sha256": "1c5ef4000f3586e340cdbf5e76c72e45eaa3ffc89bb64c5f87492cda0a818f5e",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9826,1.9415,2.0229,2.1257,1.2189,37.4916,14573196\nWinter(冬),307292,2.3090,2.2338,2.3818,2.4866,1.3575,38.3426,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_kvres_20/metrics_by_season.csv",
+    "sha256": "827e6e4f9f81749823eb6b246ecc4576a8565cece083a463fb90fa1e27db39f4",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.0925,2.0692,2.1155,2.1485,1.2737,39.8073,14573196\nWinter(冬),307292,2.3488,2.3096,2.3873,2.4486,1.3862,40.2123,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_kvres_30/metrics_by_season.csv",
+    "sha256": "36b4da864e2596e2e9266860ae87bfb905fb7c9a166aa56057f9793cc43968b8",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.1049,2.0817,2.1279,2.1585,1.2827,40.0789,14573196\nWinter(冬),307292,2.3655,2.3236,2.4067,2.4623,1.3946,40.5245,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_lasted/metrics_by_season.csv",
+    "sha256": "2d5dd7a7433f601766acf5d92d2f2ef4c4cee3a58a7b2d4930bbac2ce52725a6",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.0116,1.9833,2.0394,2.1026,1.2304,38.6823,14573196\nWinter(冬),307292,2.2989,2.2422,2.3542,2.4139,1.3451,38.9734,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_qres/metrics_by_season.csv",
+    "sha256": "5dccd8c69b2052280a98e642928f59272be74526ab1a2e6f4210239bc7f04a8c",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9852,1.9514,2.0185,2.1533,1.2222,37.7354,14573196\nWinter(冬),307292,2.3163,2.2524,2.3785,2.5317,1.3585,38.7261,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_qres_lasted/metrics_by_season.csv",
+    "sha256": "34833c3caff0507df4c4f1af2e58e4e113f1acd51d4ce36d6d53436a70c941db",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.0349,2.0113,2.0583,2.1142,1.2475,38.8277,14573196\nWinter(冬),307292,2.3110,2.2598,2.3612,2.4300,1.3674,39.6766,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large/metrics_by_season.csv",
+    "sha256": "3b85b9d52fa2cc5cb21551b5e2c630de5aa8d8c74da17b17a960d1cd91025937",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9414,1.9163,1.9662,2.0481,1.1924,37.0547,14573196\nWinter(冬),307292,2.2262,2.1772,2.2743,2.3742,1.3147,37.7938,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_12/metrics_by_season.csv",
+    "sha256": "986b8f0871566035f50643565032894eb50927ac2e8ecf85820c1397c5341581",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.0081,1.9815,2.0344,2.0791,1.2236,38.3584,14573196\nWinter(冬),307292,2.2570,2.2148,2.2985,2.3751,1.3349,38.7032,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_1B_tin12_qres_dropout_best/metrics_by_season.csv",
+    "sha256": "09247b6657a8f8d8c8f238865eda1558b1d339a9a0213d52afaeb9e6f28b5a29",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9420,1.9048,1.9786,2.0262,1.2019,36.6172,14544319\nWinter(冬),299732,2.2049,2.1428,2.2653,2.2949,1.3126,36.8859,7520083\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_2B_tin12_05/metrics_by_season.csv",
+    "sha256": "11d85f75a0a3e381742642668f86a33c52d54515475ff71ed1d24085c3e4590e",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9417,1.9148,1.9683,2.0461,1.2014,37.0245,14544319\nWinter(冬),299732,2.1572,2.1170,2.1967,2.3049,1.3025,36.9514,7520083\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_2B_tin12_best/metrics_by_season.csv",
+    "sha256": "2538a7760f0aa6007a0845b23f0cddf4f5d95914cb484006753490108dbe7236",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.8884,1.8590,1.9174,2.0026,1.1723,35.9861,14544319\nWinter(冬),299732,2.1332,2.0935,2.1722,2.2640,1.2701,36.1197,7520083\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_4B_tin12_best/metrics_by_season.csv",
+    "sha256": "4a8341004448151c495a593281c40385c795974189eb2a673950b2163548323d",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.1571,2.1120,2.2014,2.2689,1.3186,42.5367,14544319\nWinter(冬),299732,2.5071,2.4358,2.5764,2.6731,1.4730,43.5662,7520083\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_new/metrics_by_season.csv",
+    "sha256": "c42e48db27f7d68e3e4044d18fcfa264ca1c9afb913cc474dea46972f1f27a05",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9754,1.9555,1.9952,2.1000,1.2249,37.8215,14573196\nWinter(冬),307292,2.2326,2.1952,2.2693,2.3988,1.3357,38.2610,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_qres/metrics_by_season.csv",
+    "sha256": "86f31794115df85a3578073ce8a1cc4a9a29cf20c86765053bd4892190593ff4",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.1748,2.1483,2.2009,2.1893,1.3199,41.8842,14573196\nWinter(冬),307292,2.4374,2.3814,2.4921,2.4934,1.4309,42.1359,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_qres_10/metrics_by_season.csv",
+    "sha256": "c0401c17adae7107253b73c1bfc65c65a097ee6fd72947d9a13d24d5d219c2eb",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.1362,2.0873,2.1839,2.1766,1.2971,41.0787,14573196\nWinter(冬),307292,2.3983,2.3158,2.4780,2.4799,1.4043,40.9956,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_qres_best/metrics_by_season.csv",
+    "sha256": "d832ef92362f83b32cfae5e969cb7634a5c65ddf590d31bb0d00aa8f8a81fc29",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9509,1.9157,1.9855,2.0994,1.2099,37.4152,14573196\nWinter(冬),307292,2.2537,2.1802,2.3249,2.4385,1.3309,38.1306,7686449\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_qres_tin12/metrics_by_season.csv",
+    "sha256": "2e8a7c1c9067129f785429436823d0fe16f436ffa6268988734f51a11b97237c",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.8894,1.8566,1.9217,2.0035,1.1677,35.7773,14544319\nWinter(冬),299732,2.1311,2.0908,2.1707,2.2881,1.2719,35.8566,7520083\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_qres_tin12_10/metrics_by_season.csv",
+    "sha256": "7a33fd5baec69799ef877bba5d3550b9f12a5afea9df54319231df8ac2f7acfb",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9614,1.9338,1.9886,2.0500,1.2113,37.7252,14544319\nWinter(冬),299732,2.1952,2.1579,2.2319,2.3339,1.3233,37.7377,7520083\n"
+  },
+  {
+    "source": "output_checkpoints_fusion_large_qres_tin12_5/metrics_by_season.csv",
+    "sha256": "cbe3cb38967079469fcce4c20e3e84dede1371112a117903c7f41517a3ec5ab9",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9260,1.8890,1.9622,2.0420,1.1920,36.7535,14544319\nWinter(冬),299732,2.1614,2.1089,2.2127,2.3172,1.2987,36.5886,7520083\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_use_vertical_attention/metrics_by_season.csv",
+    "sha256": "5430ac7581bc0b7346673e5c06a83d199de282e0a6d435f049810ed237a8e28b",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9752,1.9481,2.0019,2.0825,1.2223,37.8008,14573196\nWinter(冬),307292,2.2397,2.1940,2.2844,2.3819,1.3315,38.1319,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_use_vertical_attention_no_phyloss/metrics_by_season.csv",
+    "sha256": "b71bd2c98efb019d850d6a6ca42f3eeffa5ee2068ebdeae8678f92a1c32fedfd",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9680,1.9287,2.0065,2.1666,1.2323,37.4052,14573196\nWinter(冬),307292,2.2604,2.2031,2.3162,2.5304,1.3647,37.9277,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_with_KV_RES/metrics_by_season.csv",
+    "sha256": "21da1f77fe7fe637caff010aa16e0c4631f13385c0f11e301a5620174544f634",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9841,1.9490,2.0186,2.1304,1.2216,37.6166,14573196\nWinter(冬),307292,2.2802,2.2241,2.3349,2.4752,1.3551,38.3993,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_without_fusion/metrics_by_season.csv",
+    "sha256": "efaf46ce9615060d779f931e059eaff49de3f0f6fef20323c83dedd16511bc1f",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9981,1.9741,2.0219,2.1633,1.2421,38.0347,14573196\nWinter(冬),307292,2.2990,2.2529,2.3441,2.4995,1.3863,39.4442,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_without_meteo/metrics_by_season.csv",
+    "sha256": "4f917ba9636c9a29f91c1df3fb63565896b44f23cf300ba8473e1218ede09115",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9458,1.9109,1.9800,2.1077,1.2060,37.0851,14573196\nWinter(冬),307292,2.2749,2.2115,2.3365,2.4945,1.3495,38.6304,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_without_vertical_attention/metrics_by_season.csv",
+    "sha256": "199bd99bba61377c43840b9368fa51055475907d9b74899df0e08d29e8110546",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.0979,2.0598,2.1353,2.1791,1.2948,39.0445,14573196\nWinter(冬),307292,2.4157,2.3519,2.4779,2.5338,1.4533,39.8538,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_without_vertical_attention_final/metrics_by_season.csv",
+    "sha256": "38ce9bfaeda68d1d6e1e94c3e5291405602320adcd8dfea6a7425904b24af178",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9706,1.9525,1.9886,2.1064,1.2240,37.9088,14573196\nWinter(冬),307292,2.2696,2.2298,2.3088,2.4360,1.3521,38.3790,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_16_8_without_vertical_attention_new_output_head/metrics_by_season.csv",
+    "sha256": "973750cbc0b1b5d811b1c363e36e24e8ec58fe9241d557970e592a9f519bbfe2",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9815,1.9505,2.0119,2.1423,1.2309,38.0166,14573196\nWinter(冬),307292,2.2709,2.2256,2.3152,2.4851,1.3638,38.6947,7686449\n"
+  },
+  {
+    "source": "output_fusion_DEM_96_36/metrics_by_season.csv",
+    "sha256": "cc532fc25f8adfe1f197e054ec2de0173c4cefd3c7713c44b6b27975723dd18c",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,2.6738,2.6054,2.7406,2.7793,1.6139,50.9954,14573196\nWinter(冬),307292,3.0687,2.9874,3.1480,3.2385,1.7819,52.6195,7686449\n"
+  },
+  {
+    "source": "output_fusion_baseline/metrics_by_season.csv",
+    "sha256": "9e82ff7aed32e9fef82c9509f2d89dddc1c0bd04fd7691b4fcbbb7107e2b777d",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9721,1.9302,2.0131,2.1224,1.2164,37.3241,14573196\nWinter(冬),307292,2.2565,2.1999,2.3117,2.4656,1.3467,37.8808,7686449\n"
+  },
+  {
+    "source": "output_fusion_baseline_final/metrics_by_season.csv",
+    "sha256": "5430ac7581bc0b7346673e5c06a83d199de282e0a6d435f049810ed237a8e28b",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9752,1.9481,2.0019,2.0825,1.2223,37.8008,14573196\nWinter(冬),307292,2.2397,2.1940,2.2844,2.3819,1.3315,38.1319,7686449\n"
+  },
+  {
+    "source": "output_fusion_baseline_final_1/metrics_by_season.csv",
+    "sha256": "5430ac7581bc0b7346673e5c06a83d199de282e0a6d435f049810ed237a8e28b",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9752,1.9481,2.0019,2.0825,1.2223,37.8008,14573196\nWinter(冬),307292,2.2397,2.1940,2.2844,2.3819,1.3315,38.1319,7686449\n"
+  },
+  {
+    "source": "output_fusion_baseline_final_latest/metrics_by_season.csv",
+    "sha256": "2c76de0d110875fbadd5d7e07dd8b8ad2e10f19553ef9eecc6a388420488a122",
+    "csv": "season,n_samples,uv_RMSE,u_RMSE,v_RMSE,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir\nAutumn(秋),606208,1.9854,1.9553,2.0150,2.1335,1.2255,37.7982,14573196\nWinter(冬),307292,2.2810,2.2264,2.3344,2.4745,1.3498,38.2093,7686449\n"
+  }
+]

@@ -1,0 +1,33 @@
+# Autoformer (序列分解 + AutoCorrelation)
+exp_name: autoformer
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: Autoformer
+  params:
+    d_model: 128
+    n_heads: 8
+    e_layers: 8
+    d_layers: 1
+    d_ff: 256
+    dropout: 0.1
+    factor: 1
+    moving_avg: 3
+train:
+  epochs: 10
+  batch_size: 256
+  lr: 0.0005
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: false      # AutoCorrelation 含 FFT，fp16 数值不稳，固定 fp32 训练
+  grad_clip: 5.0
+  log_interval: 200
+  max_train_batches: -1
+  max_val_batches: -1
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

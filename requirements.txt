@@ -1,0 +1,12 @@
+torch>=2.1
+numpy
+PyYAML
+h5py
+tqdm
+xarray
+netCDF4
+pandas
+rasterio
+matplotlib
+openpyxl
+scipy

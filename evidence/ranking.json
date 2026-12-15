@@ -1,0 +1,322 @@
+[
+  {
+    "report": "output_checkpoints_fusion_large_2B_tin12_best",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_2B_tin12_best/metrics_by_season.csv",
+    "source_sha256": "2538a7760f0aa6007a0845b23f0cddf4f5d95914cb484006753490108dbe7236",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 1.9727580215892886,
+    "speed_RMSE": 2.0927021672192194
+  },
+  {
+    "report": "output_checkpoints_fusion_large_qres_tin12",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_qres_tin12/metrics_by_season.csv",
+    "source_sha256": "2e8a7c1c9067129f785429436823d0fe16f436ffa6268988734f51a11b97237c",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 1.9726477968277516,
+    "speed_RMSE": 2.1019303700304235
+  },
+  {
+    "report": "output_checkpoints_fusion_large_1B_tin12_qres_dropout_best",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_1B_tin12_qres_dropout_best/metrics_by_season.csv",
+    "source_sha256": "09247b6657a8f8d8c8f238865eda1558b1d339a9a0213d52afaeb9e6f28b5a29",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0327482376046313,
+    "speed_RMSE": 2.1188751402260646
+  },
+  {
+    "report": "output_checkpoints_fusion_large_2B_tin12_05",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_2B_tin12_05/metrics_by_season.csv",
+    "source_sha256": "11d85f75a0a3e381742642668f86a33c52d54515475ff71ed1d24085c3e4590e",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.015550715505308,
+    "speed_RMSE": 2.1351995980204657
+  },
+  {
+    "report": "output_checkpoints_fusion_large_qres_tin12_5",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_qres_tin12_5/metrics_by_season.csv",
+    "source_sha256": "cbe3cb38967079469fcce4c20e3e84dede1371112a117903c7f41517a3ec5ab9",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.006941233408429,
+    "speed_RMSE": 2.1369771009418828
+  },
+  {
+    "report": "output_checkpoints_fusion_large_qres_tin12_10",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_qres_tin12_10/metrics_by_season.csv",
+    "source_sha256": "7a33fd5baec69799ef877bba5d3550b9f12a5afea9df54319231df8ac2f7acfb",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.041718931644958,
+    "speed_RMSE": 2.148086298468798
+  },
+  {
+    "report": "output_checkpoints_fusion_large_4B_tin12_best",
+    "n_samples": 905940,
+    "source": "output_checkpoints_fusion_large_4B_tin12_best/metrics_by_season.csv",
+    "source_sha256": "4a8341004448151c495a593281c40385c795974189eb2a673950b2163548323d",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.2788563501757886,
+    "speed_RMSE": 2.4101457644331754
+  },
+  {
+    "report": "output_checkpoints_fusion_large",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_large/metrics_by_season.csv",
+    "source_sha256": "3b85b9d52fa2cc5cb21551b5e2c630de5aa8d8c74da17b17a960d1cd91025937",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.041642924858884,
+    "speed_RMSE": 2.1632903775094605
+  },
+  {
+    "report": "output_checkpoints_fusion_large_12",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_large_12/metrics_by_season.csv",
+    "source_sha256": "986b8f0871566035f50643565032894eb50927ac2e8ecf85820c1397c5341581",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0951303870175098,
+    "speed_RMSE": 2.183155408022249
+  },
+  {
+    "report": "output_fusion_DEM_16_8_use_vertical_attention",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_use_vertical_attention/metrics_by_season.csv",
+    "source_sha256": "5430ac7581bc0b7346673e5c06a83d199de282e0a6d435f049810ed237a8e28b",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0679545685052805,
+    "speed_RMSE": 2.1877931002130966
+  },
+  {
+    "report": "output_fusion_baseline_final",
+    "n_samples": 913500,
+    "source": "output_fusion_baseline_final/metrics_by_season.csv",
+    "source_sha256": "5430ac7581bc0b7346673e5c06a83d199de282e0a6d435f049810ed237a8e28b",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0679545685052805,
+    "speed_RMSE": 2.1877931002130966
+  },
+  {
+    "report": "output_fusion_baseline_final_1",
+    "n_samples": 913500,
+    "source": "output_fusion_baseline_final_1/metrics_by_season.csv",
+    "source_sha256": "5430ac7581bc0b7346673e5c06a83d199de282e0a6d435f049810ed237a8e28b",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0679545685052805,
+    "speed_RMSE": 2.1877931002130966
+  },
+  {
+    "report": "output_checkpoints_fusion_large_new",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_large_new/metrics_by_season.csv",
+    "source_sha256": "c42e48db27f7d68e3e4044d18fcfa264ca1c9afb913cc474dea46972f1f27a05",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.06549726112067,
+    "speed_RMSE": 2.2050371851845276
+  },
+  {
+    "report": "output_checkpoints_fusion_DEM_16_8_MLP_lasted",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_lasted/metrics_by_season.csv",
+    "source_sha256": "2d5dd7a7433f601766acf5d92d2f2ef4c4cee3a58a7b2d4930bbac2ce52725a6",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.1126101897274707,
+    "speed_RMSE": 2.212212949525566
+  },
+  {
+    "report": "output_checkpoints_fusion_large_qres_best",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_large_qres_best/metrics_by_season.csv",
+    "source_sha256": "d832ef92362f83b32cfae5e969cb7634a5c65ddf590d31bb0d00aa8f8a81fc29",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.05773816069256,
+    "speed_RMSE": 2.2192605708616933
+  },
+  {
+    "report": "output_fusion_DEM_16_8_without_vertical_attention_final",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_without_vertical_attention_final/metrics_by_season.csv",
+    "source_sha256": "38ce9bfaeda68d1d6e1e94c3e5291405602320adcd8dfea6a7425904b24af178",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.07599274920128,
+    "speed_RMSE": 2.222735980134736
+  },
+  {
+    "report": "output_checkpoints_fusion_DEM_16_8_MLP_qres_lasted",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_qres_lasted/metrics_by_season.csv",
+    "source_sha256": "34833c3caff0507df4c4f1af2e58e4e113f1acd51d4ce36d6d53436a70c941db",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.131772274123712,
+    "speed_RMSE": 2.225439396033948
+  },
+  {
+    "report": "output_fusion_baseline",
+    "n_samples": 913500,
+    "source": "output_fusion_baseline/metrics_by_season.csv",
+    "source_sha256": "9e82ff7aed32e9fef82c9509f2d89dddc1c0bd04fd7691b4fcbbb7107e2b777d",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.072130625893958,
+    "speed_RMSE": 2.243716010426235
+  },
+  {
+    "report": "output_fusion_DEM_16_8_without_meteo",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_without_meteo/metrics_by_season.csv",
+    "source_sha256": "4f917ba9636c9a29f91c1df3fb63565896b44f23cf300ba8473e1218ede09115",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0623757746821174,
+    "speed_RMSE": 2.2452654692108864
+  },
+  {
+    "report": "output_fusion_DEM_16_8_with_KV_RES",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_with_KV_RES/metrics_by_season.csv",
+    "source_sha256": "21da1f77fe7fe637caff010aa16e0c4631f13385c0f11e301a5620174544f634",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0883961267180693,
+    "speed_RMSE": 2.2522865446590674
+  },
+  {
+    "report": "output_checkpoints_fusion_DEM_16_8_MLP",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP/metrics_by_season.csv",
+    "source_sha256": "1c5ef4000f3586e340cdbf5e76c72e45eaa3ffc89bb64c5f87492cda0a818f5e",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0980729600749277,
+    "speed_RMSE": 2.2535633473400485
+  },
+  {
+    "report": "output_checkpoints_fusion_DEM_16_8_MLP_kvres_20",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_kvres_20/metrics_by_season.csv",
+    "source_sha256": "827e6e4f9f81749823eb6b246ecc4576a8565cece083a463fb90fa1e27db39f4",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.1820793758820223,
+    "speed_RMSE": 2.2539148236651525
+  },
+  {
+    "report": "output_fusion_baseline_final_latest",
+    "n_samples": 913500,
+    "source": "output_fusion_baseline_final_latest/metrics_by_season.csv",
+    "source_sha256": "2c76de0d110875fbadd5d7e07dd8b8ad2e10f19553ef9eecc6a388420488a122",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.089509587450457,
+    "speed_RMSE": 2.25397444974176
+  },
+  {
+    "report": "output_fusion_DEM_16_8_without_vertical_attention_new_output_head",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_without_vertical_attention_new_output_head/metrics_by_season.csv",
+    "source_sha256": "973750cbc0b1b5d811b1c363e36e24e8ec58fe9241d557970e592a9f519bbfe2",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.0833430866127087,
+    "speed_RMSE": 2.263416689457359
+  },
+  {
+    "report": "output_checkpoints_fusion_DEM_16_8_MLP_kvres_30",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_kvres_30/metrics_by_season.csv",
+    "source_sha256": "36b4da864e2596e2e9266860ae87bfb905fb7c9a166aa56057f9793cc43968b8",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.1960176213589886,
+    "speed_RMSE": 2.2652474041113604
+  },
+  {
+    "report": "output_fusion_DEM_16_8_without_fusion",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_without_fusion/metrics_by_season.csv",
+    "source_sha256": "efaf46ce9615060d779f931e059eaff49de3f0f6fef20323c83dedd16511bc1f",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.1041279968035558,
+    "speed_RMSE": 2.2819295828773636
+  },
+  {
+    "report": "output_checkpoints_fusion_large_qres_10",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_large_qres_10/metrics_by_season.csv",
+    "source_sha256": "c0401c17adae7107253b73c1bfc65c65a097ee6fd72947d9a13d24d5d219c2eb",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.227812171275241,
+    "speed_RMSE": 2.28312861681341
+  },
+  {
+    "report": "output_checkpoints_fusion_DEM_16_8_MLP_qres",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_DEM_16_8_MLP_qres/metrics_by_season.csv",
+    "source_sha256": "5dccd8c69b2052280a98e642928f59272be74526ab1a2e6f4210239bc7f04a8c",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.1024067707356844,
+    "speed_RMSE": 2.287586919284573
+  },
+  {
+    "report": "output_fusion_DEM_16_8_use_vertical_attention_no_phyloss",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_use_vertical_attention_no_phyloss/metrics_by_season.csv",
+    "source_sha256": "b71bd2c98efb019d850d6a6ca42f3eeffa5ee2068ebdeae8678f92a1c32fedfd",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.070973420620349,
+    "speed_RMSE": 2.2954232144970796
+  },
+  {
+    "report": "output_checkpoints_fusion_large_qres",
+    "n_samples": 913500,
+    "source": "output_checkpoints_fusion_large_qres/metrics_by_season.csv",
+    "source_sha256": "86f31794115df85a3578073ce8a1cc4a9a29cf20c86765053bd4892190593ff4",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.2665343704476717,
+    "speed_RMSE": 2.2960959230751157
+  },
+  {
+    "report": "output_fusion_DEM_16_8_without_vertical_attention",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_16_8_without_vertical_attention/metrics_by_season.csv",
+    "source_sha256": "199bd99bba61377c43840b9368fa51055475907d9b74899df0e08d29e8110546",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.2099115903979794,
+    "speed_RMSE": 2.304519022776146
+  },
+  {
+    "report": "output_fusion_DEM_96_36",
+    "n_samples": 913500,
+    "source": "output_fusion_DEM_96_36/metrics_by_season.csv",
+    "source_sha256": "cc532fc25f8adfe1f197e054ec2de0173c4cefd3c7713c44b6b27975723dd18c",
+    "method": "sqrt(sum(n_season * rounded_season_rmse**2) / sum(n_season))",
+    "approximate": true,
+    "uv_RMSE": 2.8128351964378666,
+    "speed_RMSE": 2.941781600916506
+  }
+]

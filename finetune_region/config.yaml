@@ -1,0 +1,38 @@
+# 跨区域小样本微调配置（仅微调输出头 MLP）
+# 结构(tin/tout/d_model 等)从 pretrained_checkpoint 内的 model_config 读取，无需在此重复。
+
+# 预训练 checkpoint（你的 1h 基座模型 best.pth）
+pretrained_checkpoint: checkpoints_fusion_large_qres_tin12/best.pth
+# 仓库主配置：仅用于取损失权重(loss.*) 和地形 tif 路径(paths.*)
+my_config: configs/best_uv.yaml
+
+# 区域: beijing | xiongan（也可直接写 real_data 下的文件夹名）
+region: beijing
+data_root: ./data/real_data
+split_ratio: 0.8          # 每区域各自按时间顺序 8:2 切训练/测试
+
+# 冻结策略: head_mlp = 只训 output_head.trunk + output_head.heads(推荐,最省参数)
+#           output_head = 训整个输出头(含 cross-attn / horizon query)
+trainable_scope: head_mlp
+
+# 小样本正则化：dropout 本是模型结构参数，已随预训练 model_config 一并载入并在训练中生效；
+# 这里可选“覆盖输出头的 dropout 丢弃率”。数据小时建议调大(如 0.2~0.3)抑制过拟合；
+# 留空(null)=沿用预训练值。weight_decay 也是重要正则，见下。
+head_dropout: 0.2
+
+# 训练超参
+epochs: 40
+batch_size: 32
+lr: 5.0e-4
+weight_decay: 1.0e-4
+warmup_steps: 50
+max_grad_norm: 1.0
+use_amp: true
+seed: 42
+num_workers: 4
+
+# 地形 tif 路径（留空则用 my_config.paths 的默认）
+# lcz_tif_path: ./LCZ_data/lcz_probability_v3.tif
+# dem_tif_path: ../../DEM/DEM/DEM/SRTM_China_250m.tif
+
+out_dir: ./outputs/local_finetuning

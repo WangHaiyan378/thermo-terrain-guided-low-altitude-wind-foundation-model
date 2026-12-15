@@ -1,0 +1,23 @@
+# NLinear (Zeng et al. 2023)
+exp_name: nlinear
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: NLinear
+  params: {}
+train:
+  epochs: 10
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: true
+  max_train_batches: 200
+  max_val_batches: 20
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12

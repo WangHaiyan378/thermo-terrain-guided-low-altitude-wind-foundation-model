@@ -1,0 +1,32 @@
+# FEDformer (频域增强 + 序列分解)
+exp_name: fedformer
+seed: 42
+data:
+  main_config: configs/default.yaml
+model:
+  name: FEDformer
+  params:
+    d_model: 128
+    n_heads: 8
+    e_layers: 8
+    d_layers: 1
+    d_ff: 256
+    dropout: 0.1
+    moving_avg: 3
+    modes: 0          # 0 = 使用全部可用频率模式 (seq_len//2)
+train:
+  epochs: 10
+  batch_size: 256
+  lr: 0.0005
+  weight_decay: 0.0
+  loss: mse
+  num_workers: 4
+  use_amp: true
+  log_interval: 200
+  max_train_batches: -1
+  max_val_batches: -1
+eval:
+  batch_size: 256
+  num_workers: 4
+  make_plots: true
+  curve_samples: 12
