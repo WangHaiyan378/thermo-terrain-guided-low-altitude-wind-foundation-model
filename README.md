@@ -1,42 +1,26 @@
-# Thermo–Terrain Wind：热力与地形条件化的单点多高度风速预测
+# 热力-地形引导的低空风速大模型
 
-面向城市低空风况预测，在一个水平位置联合预测 **10、80、100、160、220、300 m** 六个高度的风矢量。模型输入过去 **12 小时**的风速、温湿度与近地面温度，并结合 LCZ 下垫面类别与 DEM 地形，输出未来 **1–6 小时**的 `u/v` 分量。
+面向复杂城市环境的单点、多高度风速预测。模型结合历史风廓线、温湿度等热力条件与静态地貌，输入过去 **12 小时**，联合预测未来 **1–6 小时**、**10、80、100、160、220、300 m** 六个高度的 `u/v` 风分量。
 
-本仓库整理自 `wind/multi_model_unrar/multi_model`。核心模型、损失、训练和数据处理源码保留原文件内容；新增配置、机制索引、历史结果与核验工具。研究背景、对比实验与局地微调结果来自《4号王海岩.pptx》中的“研究内容一”，详见 [研究背景](docs/background.md) 与 [实验评估和对比](docs/evaluation.md)。
+[研究背景](docs/background.md) · [实验评估与对比](docs/evaluation.md) · [评估协议与参数量](docs/checkpoint_audit.md)
 
-## 当前保留结果与 checkpoint
+## t+1 预测结果
 
-**按现存同一 905,940 样本组的历史评估表，风速大小 RMSE 最低约为 2.093 m/s；相应 `2B_tin12` 实验现存 checkpoint 的实际参数量是 1,257,793,586（约 12.58 亿 / 1.258B）。**
+**未来第 1 小时（t+1）的风速 RMSE 为 1.4339 m/s，关联模型参数量为 531,743,306（约 5.317 亿）。** 该记录在现存 12h 输入、905,940 样本组的七份评估中最低，对应 `checkpoints_fusion_large_qres_tin12/best.pth`，配置见 [best_t1.yaml](configs/best_t1.yaml)。
 
-| 历史结果口径 | 结果目录所关联的 checkpoint | 风速大小 RMSE | u/v 综合 RMSE | 实际参数量 |
-|---|---|---:|---:|---:|
-| 风速大小 RMSE 最低 | `checkpoints_fusion_large_2B_tin12/best.pth` | ≈ **2.0927 m/s** | ≈ 1.9728 m/s | **1,257,793,586** |
-| u/v 综合 RMSE 最低记录 | `checkpoints_fusion_large_qres_tin12/best.pth` | ≈ 2.1019 m/s | ≈ **1.9726 m/s** | **531,743,306** |
+以下指标均仅统计 **t+1**，汇总六个高度与全部评估样本；不对未来六个时效取平均。
 
-这些数值按保存到四位小数的分季节 RMSE、以各季样本数加权平方后开根号得到，**不是本次重新推理的结果**。两份 u/v 综合结果几乎相同。风速大小 `sqrt(u²+v²)` 的误差与两个分量的综合误差不是同一指标。
+| 场景 | 风速 RMSE（m/s） | 风速 MAE（m/s） | 参数量 |
+|---|---:|---:|---:|
+| 成都单点多高度预测 | **1.4339** | **0.7189** | 531,743,306 |
+| 北京局地适配前 | 1.5410 | 1.1612 | 531,743,306 |
+| 北京局地微调后 | **1.4129** | **1.0456** | 531,743,306 |
 
-权重路径相对于原模型目录。两份现存权重已在 CPU 上读取元信息，并逐一核对当前模型的参数键名及形状；参数总数与 state dict 元素总数一致。`2B` 文件夹是实验名称，不能作为参数量。该权重为 epoch 3、global step 28,047，验证联合损失 `0.05727983856331402`，这一 loss 不是 RMSE。
+成都 t+1 的 **u/v RMSE 分别为 1.2738 / 1.3678 m/s**。北京局地微调仅更新输出头 MLP 的 **18,427,950 个参数（约 3.47%）**，风速 RMSE 降低 **8.31%**；相较同表最优局地训练基线 MLP（1.4280 m/s），RMSE 降低 **1.06%**。成都仿真与北京实测为不同数据域，分别报告。
 
-历史 CSV 没有保存 checkpoint 哈希或评估命令，目录对应关系不能作为权重与指标的严格绑定证据；尤其 `2B` 权重内的 `output_dir` 仍留有旧实验名称。这里分别报告**可核验的历史分数**和**可核验的现存权重参数量**，不把两者描述为本次重新评估闭环。原加载器的 `val` / `test` 都选取同一组评估分片，不能将 PPT 中相同数量的验证集和测试集解释成两个独立集合。详见 [结果口径与限制](docs/checkpoint_audit.md)。
+![北京局地微调 t+1 结果](assets/results/local_finetuning.png)
 
-- [32 份历史评估汇总](evidence/ranking.csv) / [机器可读结果](evidence/ranking.json)
-- [风速最优记录关联权重核验](evidence/best_speed_checkpoint.json)
-- [u/v 最优记录关联权重核验](evidence/best_uv_checkpoint.json)
-- [25 份现存 checkpoint 元信息](evidence/checkpoint_inventory.json)
-- [PPT 多时效、消融、基线、局地微调对比](docs/evaluation.md)
-
-## 评估与局地微调摘要
-
-| 场景 | 历史结果 | 数据与口径 |
-|---|---|---|
-| 成都单点多高度预测 | 风速大小 RMSE ≈ 2.0927 m/s | 12h 输入、未来 6h，905,940 样本；历史评估表汇总 |
-| PPT 展示的主模型 | t+1 u/v RMSE = 1.2738 / 1.3678 m/s | 对应 `large_qres_tin12` 表；现存模型 5.317 亿参数 |
-| 北京局地微调 | 风速 RMSE **2.4271 → 1.9462 m/s（−19.81%）** | 六时效总体；基座 5.317 亿参数，仅训练 1,842.8 万输出头 MLP 参数 |
-| 北京局地训练后基线对比 | 本模型 1.9462，MLP 2.0069 m/s | 本模型比该表最优基线低约 3.02%；详细条件见实验文档 |
-
-![局地微调结果](assets/results/local_finetuning.png)
-
-[完整实验文档](docs/evaluation.md) 包含 PPT 的研究背景、预实验、多时效精度、消融表、基础/时间序列模型对比，以及北京微调前后逐高度、逐时效与基线结果。所有图片、CSV 和统计口径均随仓库保留；上述局地评估集合参与选模，不称独立盲测。
+指标取自留存评估 CSV，参数量经现存 checkpoint 结构核验；未重新进行全量推理。局地评估集合参与模型选择，详细统计定义与实验边界见 [评估协议](docs/checkpoint_audit.md)。可下载 [t+1 模型记录](results/t1/main_models.csv)、[局地基线对比](results/t1/local_baselines.csv) 与 [分高度结果](results/t1/local_by_height.csv)。
 
 ## 研究背景与设计目标
 
@@ -61,7 +45,7 @@ flowchart LR
 
 ## 九项机制：代码位置与核心思路
 
-下表是本项目的设计与实现索引，不等同于已经完成文献层面的原创性认定。行号对应本仓库保留的原始源码。
+以下列出九项关键机制的代码位置与核心思路。
 
 | 设计 | 代码位置 | 核心思路与实现细节 |
 |---|---|---|
@@ -72,7 +56,7 @@ flowchart LR
 | **三模态门控融合机制** | [`GatedFusionBlock`](model.py#L470)，[双门控](model.py#L503)，[`AttentionResidual`](model.py#L243) | 三个模态各自全局池化后拼接，分别经两支 MLP+sigmoid 产生逐通道 `g_attn` 与 `g_ffn`，调节跨模态注意力和 FFN 的注入强度。残差支路还有逐头 sigmoid 门与 ReZero 系数。这里是**双分支逐通道门控**，不是对三个模态施加归一化 softmax 权重。 |
 | **垂直层间注意力** | [`VerticalInterLayerAttention`](model.py#L581)，[`EncoderBlock`](model.py#L613) | 将 `(B,T×H,d)` 重排为 `(B×T,H,d)`，在同一时刻的六个高度之间单独执行多头注意力；加入可学习的每头高度对偏置。与覆盖整个时高序列的自注意力互补。 |
 | **时间–高度旋转编码机制** | [`TimeHeightRoPE`](model.py#L160)，[`RoPEMultiheadAttention`](model.py#L268)，[高度位置构造](model.py#L882)，[`_wind_positions`](model.py#L912) | 将每个注意力头的特征子空间分给时间轴与高度轴，对 Q/K 分别旋转。时间取历史索引；高度使用真实米数归一化后的相对位置，因此 10→80 m 与 80→100 m 不会被视为等间距。用于风速自注意力与主编码器；跨模态注意力及独立垂直注意力没有套用该 RoPE。 |
-| **面向多步预测的多时效自适应输出机制** | [`CrossAttnHorizonOutputHead`](model.py#L741)，[`MultiHorizonOutputHead`](model.py#L671)，[`build_output_head`](model.py#L845) | 最优记录关联配置采用 `cross_attn`：每个未来时效拥有 query 与 horizon embedding，分别读取各高度完整历史；共享可残差深堆的 MLP 主干，再接每时效独立头。`delta` 模式输出最后观测锚点加预测增量。另保留先时间池化的 `pooled` 版本与消融用简单输出头。 |
+| **面向多步预测的多时效自适应输出机制** | [`CrossAttnHorizonOutputHead`](model.py#L741)，[`MultiHorizonOutputHead`](model.py#L671)，[`build_output_head`](model.py#L845) | t+1 主结果关联配置采用 `cross_attn`：每个未来时效拥有 query 与 horizon embedding，分别读取各高度完整历史；共享可残差深堆的 MLP 主干，再接每时效独立头。`delta` 模式输出最后观测锚点加预测增量。另保留先时间池化的 `pooled` 版本与消融用简单输出头。 |
 | **考虑物理一致性的抗平滑损失函数** | [`PhysicsConsistencyLoss`](losses.py#L90)，[各子损失](losses.py#L45)，[训练调用](train.py) | 联合逐时效加权 L1、时间差分 Smooth-L1、高度差分 Smooth-L1、强风条件 L1、单侧方差保持与时间 FFT 幅值 L1。兼顾数值误差、变化趋势、垂直结构、强风及短时波动，降低多步回归过平滑的倾向。它是软约束损失，不是求解流体方程的硬物理约束。 |
 
 损失的实际形式：
@@ -86,7 +70,7 @@ L = λ_base · L1_horizon
                + λ_spectral · L1(|rFFT(prediction)|, |rFFT(target)|)]
 ```
 
-`shear_loss` 目前比较相邻高度层差分，**没有除以物理层间距**，不能称为严格的 `∂u/∂z` 约束。强风阈值在归一化尺度上计算；`WIND_SCALE=20` 时阈值 `0.6` 约等于 12 m/s。风速最优记录关联配置的四项辅助系数均为 `0.01`、频谱子系数 `0.01`、时效权重 `horizon_alpha=-0.8`；负值表示近期权重更高，不能按注释泛称该次训练“远期加权更高”。详见 [从权重提取的配置](configs/best_speed.yaml)。
+`shear_loss` 目前比较相邻高度层差分，**没有除以物理层间距**，不能称为严格的 `∂u/∂z` 约束。强风阈值在归一化尺度上计算；`WIND_SCALE=20` 时阈值 `0.6` 约等于 12 m/s。t+1 主结果关联配置的四项辅助系数均为 `0.01`、频谱子系数 `0.01`、时效权重 `horizon_alpha=-0.8`；负值表示近期权重更高，不能按注释泛称该次训练“远期加权更高”。详见 [从权重提取的配置](configs/best_t1.yaml)。
 
 ## 输入、输出和数据划分
 
@@ -103,14 +87,15 @@ L = λ_base · L1_horizon
 
 ## 使用
 
-建议 Python 3.10+。先安装适合本机 CPU/CUDA 的 PyTorch，再安装其余依赖；本次核心 CPU 检查环境为 PyTorch 2.10.0。`configs/default.yaml` 是便于试运行的小型配置，**不是上述 12.58 亿参数模型**。
+建议 Python 3.10+。先安装适合本机 CPU/CUDA 的 PyTorch，再安装其余依赖；本次核心 CPU 检查环境为 PyTorch 2.10.0。`configs/default.yaml` 是便于试运行的小型配置，**不是上述 5.317 亿参数模型**。
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/smoke_test.py
-python scripts/rebuild_ranking.py
+python scripts/build_t1_results.py
+python scripts/plot_results.py
 ```
 
 将已授权的原始数据、LCZ/DEM 和 HDF5 缓存放在 `data/`，或通过 `--override paths.xxx=...` 指定路径。原始数据、预处理缓存和权重不包含在 Git 中。预处理示例：
@@ -130,16 +115,16 @@ python preprocess_chengdu.py \
 python train.py --config configs/default.yaml
 
 # 复用已留存权重评估；权重内 model_config 决定模型结构
-python evaluate.py --config configs/best_speed.yaml \
-  --checkpoint /path/to/checkpoints_fusion_large_2B_tin12/best.pth \
+python evaluate.py --config configs/best_t1.yaml \
+  --checkpoint /path/to/checkpoints_fusion_large_qres_tin12/best.pth \
   --split test
 
-# 从最优实验配置重新训练：需自行准备足够资源与数据
-# torchrun --standalone --nproc_per_node=8 train.py --config configs/best_speed.yaml
+# 从 t+1 主结果关联配置重新训练：需自行准备足够资源与数据
+# torchrun --standalone --nproc_per_node=8 train.py --config configs/best_t1.yaml
 
 # 仅 CPU 元信息、参数数目和结构核验，不运行推理
 CUDA_VISIBLE_DEVICES='' python scripts/audit_checkpoint.py \
-  /path/to/checkpoints_fusion_large_2B_tin12/best.pth
+  /path/to/checkpoints_fusion_large_qres_tin12/best.pth
 ```
 
 只加载可信来源的旧 checkpoint；其序列化包含 `ModelConfig` 对象，需要 `weights_only=False`。恢复模型时保留 checkpoint 内的输出头与残差开关；擅自打开 query/KV residual 会改变前向行为。
@@ -152,7 +137,7 @@ train.py / evaluate.py           原始训练和评估入口
 config.py / configs/             配置解析、小模型及现存最优实验配置
 *dataset.py / *loader.py         风廓线、热力条件与地形数据接口
 scripts/                        CPU 冒烟、权重结构核验、历史分数汇总
-results/                        PPT 表格、远端对比和局地微调结果
+results/                        t+1 汇总、基线对比和局地微调结果
 assets/                         架构、预测曲线与结果图
 baselines/ / baselines_advanced/ 对比模型源码
 finetune_region/                局地微调、预训练评估与微调评估源码

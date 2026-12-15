@@ -1,0 +1,8 @@
+report,n_samples,step,speed_RMSE,speed_MAE,dir_RMSE_deg,n_valid_dir,u_RMSE,u_MAE,u_ACC,v_RMSE,v_MAE,v_ACC
+output_checkpoints_fusion_large_qres_tin12,905940,t+1,1.4339,0.7189,21.6615,3677310,1.2738,0.6781,0.9388,1.3678,0.7076,0.9215
+output_checkpoints_fusion_large_2B_tin12_best,905940,t+1,1.4480,0.7258,21.8000,3677310,1.2811,0.6828,0.9381,1.3775,0.7130,0.9204
+output_checkpoints_fusion_large_qres_tin12_5,905940,t+1,1.4552,0.7420,21.9305,3677310,1.2823,0.6934,0.9381,1.3943,0.7284,0.9185
+output_checkpoints_fusion_large_2B_tin12_05,905940,t+1,1.4607,0.7465,22.1638,3677310,1.2945,0.7006,0.9369,1.3931,0.7305,0.9187
+output_checkpoints_fusion_large_1B_tin12_qres_dropout_best,905940,t+1,1.4766,0.7502,23.2132,3677310,1.3458,0.7083,0.9317,1.4570,0.7472,0.9113
+output_checkpoints_fusion_large_qres_tin12_10,905940,t+1,1.5261,0.7996,23.9630,3677310,1.3733,0.7563,0.9288,1.4702,0.7854,0.9090
+output_checkpoints_fusion_large_4B_tin12_best,905940,t+1,1.7336,0.8607,27.0809,3677310,1.5994,0.8341,0.9045,1.7217,0.8725,0.8769
