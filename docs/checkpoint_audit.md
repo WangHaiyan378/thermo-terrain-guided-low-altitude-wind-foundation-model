@@ -53,7 +53,7 @@ RMSE_t1 = sqrt(mean_samples,heights((speed_pred[t+1] - speed_true[t+1])²))
 - 局地微调每个 epoch 使用名为 `test` 的加载器选择 best checkpoint，该集合承担验证/选模功能。
 - 局地样本先构建连续小时滑窗再按时间切分，未显式设置边界隔离间隔；严格独立测试需排查边界窗口共享目标时刻的问题。
 - 历史 CSV 未保存 checkpoint 哈希、完整评估命令与样本身份清单。指标与现存权重依据实验目录关联，尚未通过新的全量推理严格绑定。
-- checkpoint 检查使用 CPU/meta 元信息核验结构与参数数目，未完整读取全部大型张量载荷或重新推理。当前结果不构成权重数值完整性验证。
+- 两份主模型最初通过 CPU/meta 元信息核验结构与参数数目。发布至 Hugging Face 的 531,743,306 参数模型进一步完成全部 6,673 个张量的有限值检查、无损导出与逐张量数值相等核对，并通过严格加载和合成输入前向检查；这些检查不替代真实数据集的全量评估。另一较大模型仍仅完成元信息核验。
 
 重新评估时应固定训练、验证和独立测试期，消除划分边界重叠，并保存样本清单、checkpoint SHA256、配置与运行命令。基线比较还需固定训练预算及实际运行配置。
 
@@ -62,3 +62,12 @@ RMSE_t1 = sqrt(mean_samples,heights((speed_pred[t+1] - speed_true[t+1])²))
 模型总参数 **531,743,306**，实际微调 **18,427,950**，`trainable_scope=head_mlp`，现存两份局地 best 权重均记录 epoch 11。其验证 loss 不完全相同，不能仅凭 epoch 相同认定为相同权重。结构核验见 [局地权重记录](../evidence/local_finetuned_checkpoints.json)。
 
 本文使用局地训练比较表的 t+1 行：风速 RMSE **1.5410 → 1.4129 m/s**。北京与成都结果采用不同数据域，分别解释。
+
+## 公开权重
+
+[Hugging Face 模型仓库](https://huggingface.co/sdfwasdf/thermo-terrain-guided-low-altitude-wind-foundation-model) 提供完整 float32 推理权重、配置与加载代码，文件大小 **2,127,700,640 字节**。不包含优化器状态。原训练 checkpoint 的 SHA256、导出权重 SHA256 及数值核对记录见 [weights_manifest.json](https://huggingface.co/sdfwasdf/thermo-terrain-guided-low-altitude-wind-foundation-model/blob/main/weights_manifest.json)。
+
+```text
+model.safetensors SHA256
+cbfa58d6c496fabad2d0da0643db76959e4d5a459a94e52df013b14bf3f8df48
+```

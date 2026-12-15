@@ -2,7 +2,7 @@
 
 面向复杂城市环境的单点、多高度风速预测。模型结合历史风廓线、温湿度等热力条件与静态地貌，输入过去 **12 小时**，联合预测未来 **1–6 小时**、**10、80、100、160、220、300 m** 六个高度的 `u/v` 风分量。
 
-[研究背景](docs/background.md) · [实验评估与对比](docs/evaluation.md) · [评估协议与参数量](docs/checkpoint_audit.md)
+[模型权重（Hugging Face）](https://huggingface.co/sdfwasdf/thermo-terrain-guided-low-altitude-wind-foundation-model) · [研究背景](docs/background.md) · [实验评估与对比](docs/evaluation.md) · [评估协议与参数量](docs/checkpoint_audit.md)
 
 ## t+1 预测结果
 
@@ -84,6 +84,19 @@ L = λ_base · L1_horizon
 | `target_uv` / 模型输出 | `(B,6,6,2)` | 未来六个时效的六层 u/v；物理值需乘 20 |
 
 成都数据读取、预处理和 HDF5 分片接口保留在 [`preprocess_chengdu.py`](preprocess_chengdu.py)、[`chengdu_dataset.py`](chengdu_dataset.py) 与 [`preprocessed_dataset.py`](preprocessed_dataset.py)。默认 `train_ratio=0.8` 在实现中产生月份边界 `round(12×0.8)=10`：每年 1–9 月训练，10–12 月评估；这不是随机 80/20 划分，也不是后来降尺度项目的“每月 1–25 日”方案。确切实验划分仍须与当次 HDF5 分片清单核对。
+
+## 下载模型权重
+
+[t+1 主结果关联模型已发布至 Hugging Face](https://huggingface.co/sdfwasdf/thermo-terrain-guided-low-altitude-wind-foundation-model)。提供约 **2.13 GB** 的 `model.safetensors`、模型配置、原生 PyTorch 加载代码和 SHA256 校验信息。全部 **531,743,306** 个参数以原始 float32 精度导出，逐张量数值与原 checkpoint 完全一致；不包含优化器状态。
+
+```bash
+pip install huggingface_hub safetensors
+hf download sdfwasdf/thermo-terrain-guided-low-altitude-wind-foundation-model --local-dir ./wind-model
+cd wind-model
+python -c "from load_model import load_model; model = load_model('.'); print(sum(p.numel() for p in model.parameters()))"
+```
+
+完整输入示例见 [模型说明与加载示例](https://huggingface.co/sdfwasdf/thermo-terrain-guided-low-altitude-wind-foundation-model#下载与加载)。这份权重是成都预训练模型，局地微调结果对应另一份权重。
 
 ## 使用
 
