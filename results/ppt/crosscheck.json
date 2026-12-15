@@ -1,0 +1,45 @@
+{
+  "ppt_slide19_exact_source": "output_checkpoints_fusion_large_qres_tin12/metrics_by_timestep.csv",
+  "ablation_matches": [
+    {
+      "variant": "Full model",
+      "matching_t1_sources": [
+        "output_fusion_baseline_final_1/metrics_by_timestep.csv",
+        "output_fusion_baseline_final/metrics_by_timestep.csv",
+        "output_fusion_DEM_16_8_use_vertical_attention/metrics_by_timestep.csv"
+      ]
+    },
+    {
+      "variant": "Without vertical attention",
+      "matching_t1_sources": [
+        "output_fusion_DEM_16_8_without_vertical_attention_new_output_head/metrics_by_timestep.csv"
+      ]
+    },
+    {
+      "variant": "Without physics consistency loss",
+      "matching_t1_sources": [
+        "output_fusion_DEM_16_8_use_vertical_attention_no_phyloss/metrics_by_timestep.csv"
+      ]
+    },
+    {
+      "variant": "Without multimodal fusion",
+      "matching_t1_sources": [
+        "output_fusion_DEM_16_8_without_fusion/metrics_by_timestep.csv"
+      ]
+    },
+    {
+      "variant": "Without thermodynamics",
+      "matching_t1_sources": [
+        "output_fusion_DEM_16_8_without_meteo/metrics_by_timestep.csv"
+      ]
+    },
+    {
+      "variant": "Without static terrain",
+      "matching_t1_sources": [
+        "output_fusion_DEM_16_8_without_LCZ/DEM/metrics_by_timestep.csv"
+      ]
+    }
+  ],
+  "field_pretrained": "all six rows match speed_MAE and dir_MAE at t+1",
+  "field_finetuned": "all six rows match speed_MAE and dir_MAE at t+1"
+}

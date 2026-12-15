@@ -61,7 +61,7 @@ PPT 标注训练 2,692,620 条、验证 905,940 条、测试 905,940 条，`tin=
 
 ## 消融实验
 
-PPT 第 20 页表格为嵌入图片，以下数据经图像核读转为 [ablation.csv](../results/ppt/ablation.csv)。完整模型行与历史较小模型的 t+1 结果对应，**不是上面的 5.317 亿或 12.58 亿模型完整消融矩阵**。
+PPT 第 20 页表格为嵌入图片，以下数据经图像核读转为 [ablation.csv](../results/ppt/ablation.csv)。六行数值均已与保留 CSV 的 t+1 行交叉核对（见 [crosscheck.json](../results/ppt/crosscheck.json) 和 [原始消融时效表](../results/ablation/)）。完整模型行与历史较小模型的 t+1 结果对应，**不是上面的 5.317 亿或 12.58 亿模型完整消融矩阵**。
 
 | variant | u_RMSE | u_ACC | v_RMSE | v_ACC |
 | --- | --- | --- | --- | --- |

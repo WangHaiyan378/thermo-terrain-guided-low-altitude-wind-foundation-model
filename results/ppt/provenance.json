@@ -1,0 +1,828 @@
+{
+  "presentation": {
+    "file": "4号王海岩.pptx",
+    "sha256": "2283f3ce22e0476b10508c69289c6d06cab9af9c5930046f6277f9dbb9be09e2",
+    "slides": 34
+  },
+  "scope": "research content 1, slides 11–26; supporting background paraphrased from slides 5–6",
+  "extraction": [
+    {
+      "slide": 11,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide11_01.png",
+          "ppt_media": "ppt/media/image20.png",
+          "sha256": "37d507656f4eff8ee1074128a720bbe9f9fb497683a6986967d6138afa6e3314",
+          "size": [
+            305,
+            249
+          ]
+        },
+        {
+          "file": "media/slide11_02.png",
+          "ppt_media": "ppt/media/image21.png",
+          "sha256": "04299e8112274528b65efaa7dc985d9bfe1988c1e513c0d23136a9c5d491d942",
+          "size": [
+            418,
+            265
+          ]
+        },
+        {
+          "file": "media/slide11_03.png",
+          "ppt_media": "ppt/media/image22.png",
+          "sha256": "528dcc84cba43c9c9a1bd7e4394dd0e4ef0cea920736fde6ab59b2aa8ae11bbd",
+          "size": [
+            365,
+            232
+          ]
+        },
+        {
+          "file": "media/slide11_04.png",
+          "ppt_media": "ppt/media/image23.png",
+          "sha256": "61132e1594097ba3403f4653d8daf73b43009a763325638bc1213cbbd57619c9",
+          "size": [
+            205,
+            216
+          ]
+        },
+        {
+          "file": "media/slide11_05.png",
+          "ppt_media": "ppt/media/image24.png",
+          "sha256": "7b2275d6bfab954f6f3aa5be9b843cfe9b53531d3ff5a39c2d86bcdf08846f35",
+          "size": [
+            208,
+            215
+          ]
+        },
+        {
+          "file": "media/slide11_06.png",
+          "ppt_media": "ppt/media/image25.png",
+          "sha256": "52b1eebb853186fde97bc5f16781fe069379627b776d5e1a1db01c61d44e2854",
+          "size": [
+            370,
+            198
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide12_01.png",
+          "ppt_media": "ppt/media/image26.png",
+          "sha256": "975c87106955d8826b3c57f36456221d880d8395b0a780fe9a95377bc72ff266",
+          "size": [
+            1672,
+            941
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide13_01.png",
+          "ppt_media": "ppt/media/image27.png",
+          "sha256": "584040f9bbdb631afcb82f49483fa7d36046bc7ba598074029483aeb39a34fe9",
+          "size": [
+            1480,
+            502
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 14,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide14_01.png",
+          "ppt_media": "ppt/media/image27.png",
+          "sha256": "584040f9bbdb631afcb82f49483fa7d36046bc7ba598074029483aeb39a34fe9",
+          "size": [
+            1480,
+            502
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 15,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide15_01.png",
+          "ppt_media": "ppt/media/image27.png",
+          "sha256": "584040f9bbdb631afcb82f49483fa7d36046bc7ba598074029483aeb39a34fe9",
+          "size": [
+            1480,
+            502
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 16,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide16_01.png",
+          "ppt_media": "ppt/media/image28.png",
+          "sha256": "ccabd8e67ed79e40b4ec345469076ff7d8da3e58c2259ca38e68217a95537c8f",
+          "size": [
+            747,
+            868
+          ]
+        },
+        {
+          "file": "media/slide16_02.png",
+          "ppt_media": "ppt/media/image29.png",
+          "sha256": "01ffbbc73ee860ba9983421794ae1e2746be116b2e544cf10d912c0d4279cc49",
+          "size": [
+            847,
+            867
+          ]
+        },
+        {
+          "file": "media/slide16_03.png",
+          "ppt_media": "ppt/media/image30.png",
+          "sha256": "5d33e019779004c59ea52cff9b99d4803272bd99920d6fab3871b8ff20ee98e2",
+          "size": [
+            744,
+            835
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 17,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide17_01.png",
+          "ppt_media": "ppt/media/image31.png",
+          "sha256": "dfa10fb7a7bf3b47f359dd359905805532a9d94512db08d2e74854cbbb52d266",
+          "size": [
+            930,
+            408
+          ]
+        },
+        {
+          "file": "media/slide17_02.png",
+          "ppt_media": "ppt/media/image32.png",
+          "sha256": "7690474acae08f017c1f976d1f27d9210a94f803f3cc9cde075f1c88841df301",
+          "size": [
+            1465,
+            725
+          ]
+        },
+        {
+          "file": "media/slide17_03.png",
+          "ppt_media": "ppt/media/image33.png",
+          "sha256": "186a9c93a95cf8cd9390a773a6734f6999866025416c037d7e548c913b4ddec5",
+          "size": [
+            2048,
+            1408
+          ]
+        },
+        {
+          "file": "media/slide17_04.png",
+          "ppt_media": "ppt/media/image34.png",
+          "sha256": "df4b039409f8d5e7b232e1ad47f674bdbcfc4a3569ecbfc99ef0bacde60511d8",
+          "size": [
+            1448,
+            1086
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 18,
+      "tables": [
+        [
+          [
+            "",
+            "M =8，N =2\n参数量500万",
+            "M =16，N =2\n参数量1500万",
+            "M =16，N =8\n参数量2000万"
+          ],
+          [
+            "U_RMSE(t+1)",
+            "1.4249",
+            "1.3939",
+            "1.3669"
+          ],
+          [
+            "V_RMSE(t+1)",
+            "1.4952",
+            "1.4599",
+            "1.4301"
+          ]
+        ],
+        [
+          [
+            "",
+            "tin = 6",
+            "tin = 12"
+          ],
+          [
+            "U_RMSE(t+1)",
+            "1.3669",
+            "1.3489"
+          ],
+          [
+            "V_RMSE(t+1)",
+            "1.4301",
+            "1.4207"
+          ]
+        ]
+      ],
+      "media": []
+    },
+    {
+      "slide": 19,
+      "tables": [
+        [
+          [
+            "step",
+            "u_RMSE",
+            "u_MAE",
+            "u_ACC",
+            "v_RMSE",
+            "v_MAE",
+            "v_ACC"
+          ],
+          [
+            "t+1",
+            "1.2738",
+            "0.6781",
+            "0.9388",
+            "1.3678",
+            "0.7076",
+            "0.9215"
+          ],
+          [
+            "t+2",
+            "1.6023",
+            "0.9603",
+            "0.9013",
+            "1.7064",
+            "0.9888",
+            "0.8748"
+          ],
+          [
+            "t+3",
+            "1.8517",
+            "1.1509",
+            "0.8657",
+            "1.9452",
+            "1.1681",
+            "0.8340"
+          ],
+          [
+            "t+4",
+            "2.0575",
+            "1.3002",
+            "0.8311",
+            "2.1310",
+            "1.2973",
+            "0.7973"
+          ],
+          [
+            "t+5",
+            "2.2283",
+            "1.4271",
+            "0.7986",
+            "2.2852",
+            "1.4074",
+            "0.7648"
+          ],
+          [
+            "t+6",
+            "2.3876",
+            "1.5478",
+            "0.7654",
+            "2.4188",
+            "1.5068",
+            "0.7343"
+          ]
+        ]
+      ],
+      "media": [
+        {
+          "file": "media/slide19_01.png",
+          "ppt_media": "ppt/media/image35.png",
+          "sha256": "4da3cfff710a0c57c59b445d98b48555eeb905752a8ad5f20a87a8ff9366b0fb",
+          "size": [
+            658,
+            366
+          ]
+        },
+        {
+          "file": "media/slide19_02.png",
+          "ppt_media": "ppt/media/image36.png",
+          "sha256": "6ed16aacda4ee0761b101a67db97876ba03fc21730c89bd41e4f15aeccaab625",
+          "size": [
+            654,
+            366
+          ]
+        },
+        {
+          "file": "media/slide19_03.png",
+          "ppt_media": "ppt/media/image37.png",
+          "sha256": "187b85f31bc1580ac309c6b1f4612e7cc315efd4c390406237575ac884e142eb",
+          "size": [
+            660,
+            370
+          ]
+        },
+        {
+          "file": "media/slide19_04.png",
+          "ppt_media": "ppt/media/image38.png",
+          "sha256": "bf7a17ad0f1ad69db042d6af81d70612e74df7370db1e68371c58e6b5eb737b2",
+          "size": [
+            664,
+            364
+          ]
+        },
+        {
+          "file": "media/slide19_05.png",
+          "ppt_media": "ppt/media/image39.png",
+          "sha256": "25d4cc722e9f3cb569b26fd75732babda15a9d1c573d4c2e08772c87594c149b",
+          "size": [
+            660,
+            366
+          ]
+        },
+        {
+          "file": "media/slide19_06.png",
+          "ppt_media": "ppt/media/image40.png",
+          "sha256": "f6b62264d483f04b76b60cebbe6199f0824ab8b013f369db15bfd97ca3bca8fb",
+          "size": [
+            636,
+            370
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 20,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide20_01.png",
+          "ppt_media": "ppt/media/image41.png",
+          "sha256": "d7e2900dfc52d2466079a740436f7af768aac2539b6dbfaa451010e8f1cbc03c",
+          "size": [
+            814,
+            416
+          ]
+        },
+        {
+          "file": "media/slide20_02.png",
+          "ppt_media": "ppt/media/image42.png",
+          "sha256": "b4e9f079586c1d59a979c3a8576765e6be5a91e63f552b6c8c3a58617687bab3",
+          "size": [
+            1448,
+            1086
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 21,
+      "tables": [
+        [
+          [
+            "基础深度学习模型",
+            "u_RMSE",
+            "u_ACC",
+            "v_RMSE",
+            "v_ACC"
+          ],
+          [
+            "DLinear [6]",
+            "1.7003",
+            "0.8877",
+            "1.8355",
+            "0.8533"
+          ],
+          [
+            "GRU [3]",
+            "1.5994",
+            "0.9014",
+            "1.7345",
+            "0.8701"
+          ],
+          [
+            "LSTM [2]",
+            "1.6098",
+            "0.9000",
+            "1.7468",
+            "0.8680"
+          ],
+          [
+            "MLP [7]",
+            "1.5944",
+            "0.9019",
+            "1.7286",
+            "0.8709"
+          ],
+          [
+            "NLinear [6]",
+            "1.7374",
+            "0.8861",
+            "1.8821",
+            "0.8519"
+          ],
+          [
+            "Persistence [1]",
+            "1.7616",
+            "0.8860",
+            "1.9212",
+            "0.8508"
+          ],
+          [
+            "N-BEATS [4]",
+            "1.6021",
+            "0.9011",
+            "1.7398",
+            "0.8699"
+          ],
+          [
+            "N-HiTS [5]",
+            "1.5958",
+            "0.9019",
+            "1.7302",
+            "0.8709"
+          ],
+          [
+            "Transformer [8]",
+            "1.5706",
+            "0.9063",
+            "1.7035",
+            "0.8767"
+          ],
+          [
+            "Ours",
+            "1.2738",
+            "0.9388",
+            "1.3678",
+            "0.9215"
+          ]
+        ]
+      ],
+      "media": []
+    },
+    {
+      "slide": 22,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide22_01.png",
+          "ppt_media": "ppt/media/image43.png",
+          "sha256": "d1fe915d7dfe3933a657ee4ebb7644ca0cf78155573d7c19aa2f133928d580a0",
+          "size": [
+            2062,
+            572
+          ]
+        },
+        {
+          "file": "media/slide22_02.png",
+          "ppt_media": "ppt/media/image44.png",
+          "sha256": "55470e40b41829481eff307f15efe98b3048386378707ed1b5eeaf5d238061a0",
+          "size": [
+            2032,
+            870
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 23,
+      "tables": [
+        [
+          [
+            "改进的时间序列预测模型",
+            "u_RMSE",
+            "u_ACC",
+            "v_RMSE",
+            "v_ACC"
+          ],
+          [
+            "Autoformer [2]",
+            "1.7471",
+            "0.8863",
+            "1.8687",
+            "0.8540"
+          ],
+          [
+            "FEDformer [3]",
+            "1.6860",
+            "0.8926",
+            "1.8246",
+            "0.8597"
+          ],
+          [
+            "Informer [1]",
+            "1.7199",
+            "0.8932",
+            "1.8796",
+            "0.8595"
+          ],
+          [
+            "iTransformer [4]",
+            "1.6132",
+            "0.9019",
+            "1.7538",
+            "0.8705"
+          ],
+          [
+            "Timemixer [5]",
+            "1.6893",
+            "0.8894",
+            "1.8182",
+            "0.8563"
+          ],
+          [
+            "TimesNet [6]",
+            "1.5877",
+            "0.9046",
+            "1.7256",
+            "0.8742"
+          ],
+          [
+            "Ours",
+            "1.2738",
+            "0.9388",
+            "1.3678",
+            "0.9215"
+          ]
+        ]
+      ],
+      "media": []
+    },
+    {
+      "slide": 24,
+      "tables": [],
+      "media": [
+        {
+          "file": "media/slide24_01.png",
+          "ppt_media": "ppt/media/image45.png",
+          "sha256": "3bc6a416717b50be40799b569931f0e5055567c955f2c6759312d463f1c676c5",
+          "size": [
+            2034,
+            576
+          ]
+        },
+        {
+          "file": "media/slide24_02.png",
+          "ppt_media": "ppt/media/image46.png",
+          "sha256": "d56df3a34c559566166aa75e6503eb05588711dba48eff0615403b257ec2a3eb",
+          "size": [
+            2026,
+            872
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 25,
+      "tables": [
+        [
+          [
+            "height",
+            "speed_MAE",
+            "dir_MAE"
+          ],
+          [
+            "10m",
+            "0.6599",
+            "29.6513"
+          ],
+          [
+            "80m",
+            "1.1753",
+            "35.5454"
+          ],
+          [
+            "100m",
+            "1.1476",
+            "29.9582"
+          ],
+          [
+            "160m",
+            "1.2711",
+            "30.4118"
+          ],
+          [
+            "220m",
+            "1.3408",
+            "30.9206"
+          ],
+          [
+            "300m",
+            "1.3726",
+            "30.2411"
+          ]
+        ]
+      ],
+      "media": [
+        {
+          "file": "media/slide25_01.jpeg",
+          "ppt_media": "ppt/media/image47.jpeg",
+          "sha256": "7114ccb038908562800c9402b09007083ca067b6f65430608f4cb0b874b293b1",
+          "size": [
+            1706,
+            1279
+          ]
+        },
+        {
+          "file": "media/slide25_02.png",
+          "ppt_media": "ppt/media/image48.png",
+          "sha256": "044e9757562bade643e5c2782cfcb9006ed5761ec08def1d8fab67e38c568d73",
+          "size": [
+            501,
+            514
+          ]
+        }
+      ]
+    },
+    {
+      "slide": 26,
+      "tables": [
+        [
+          [
+            "height",
+            "speed_MAE",
+            "dir_MAE",
+            "改进率"
+          ],
+          [
+            "10m",
+            "0.6055",
+            "26.8598",
+            "8%"
+          ],
+          [
+            "80m",
+            "0.9453",
+            "30.1915",
+            "20%"
+          ],
+          [
+            "100m",
+            "1.0500",
+            "29.8231",
+            "8%"
+          ],
+          [
+            "160m",
+            "1.1755",
+            "29.4164",
+            "8%"
+          ],
+          [
+            "220m",
+            "1.2498",
+            "29.9428",
+            "7%"
+          ],
+          [
+            "300m",
+            "1.2473",
+            "30.5583",
+            "9%"
+          ]
+        ],
+        [
+          [
+            "Model",
+            "Speed-RMSE",
+            "MyModel-RMSE",
+            "提升率"
+          ],
+          [
+            "MLP",
+            "2.0069",
+            "1.9462",
+            "+3.0% "
+          ],
+          [
+            "Transformer",
+            "2.0434",
+            "1.9462",
+            "+4.8%"
+          ],
+          [
+            "InFormer",
+            "2.0509",
+            "1.9462",
+            "+5.1%"
+          ],
+          [
+            "iTransformer",
+            "2.0514",
+            "1.9462",
+            "+5.1%"
+          ],
+          [
+            "GRU",
+            "2.0555",
+            "1.9462",
+            "+5.3%"
+          ],
+          [
+            "LSTM",
+            "2.0734",
+            "1.9462",
+            "+6.1%"
+          ],
+          [
+            "TimesNet",
+            "2.1817",
+            "1.9462",
+            "+10.8%"
+          ],
+          [
+            "NHits",
+            "2.2937",
+            "1.9462",
+            "+15.1%"
+          ],
+          [
+            "NBeats",
+            "2.3615",
+            "1.9462",
+            "+17.6%"
+          ],
+          [
+            "AutoFormer",
+            "2.3939",
+            "1.9462",
+            "+18.7%"
+          ],
+          [
+            "FedFormer",
+            "3.2334",
+            "1.9462",
+            "+40.1%"
+          ],
+          [
+            "TsMixer",
+            "3.2500",
+            "1.9462",
+            "+40.1%"
+          ],
+          [
+            "Dlinear",
+            "3.7735",
+            "1.9462",
+            "+48.4%"
+          ],
+          [
+            "Nlinear",
+            "4.5630",
+            "1.9462",
+            "+57.3%"
+          ]
+        ]
+      ],
+      "media": [
+        {
+          "file": "media/slide26_01.png",
+          "ppt_media": "ppt/media/image36.png",
+          "sha256": "6ed16aacda4ee0761b101a67db97876ba03fc21730c89bd41e4f15aeccaab625",
+          "size": [
+            654,
+            366
+          ]
+        }
+      ]
+    }
+  ],
+  "selected_images": [
+    "slide12_01.png",
+    "slide13_01.png",
+    "slide16_01.png",
+    "slide16_02.png",
+    "slide16_03.png",
+    "slide19_01.png",
+    "slide19_02.png",
+    "slide19_03.png",
+    "slide19_04.png",
+    "slide19_05.png",
+    "slide19_06.png",
+    "slide20_01.png",
+    "slide20_02.png",
+    "slide22_01.png",
+    "slide22_02.png",
+    "slide24_01.png",
+    "slide24_02.png"
+  ]
+}

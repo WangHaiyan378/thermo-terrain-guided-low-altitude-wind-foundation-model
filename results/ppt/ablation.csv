@@ -1,0 +1,7 @@
+variant,u_RMSE,u_ACC,v_RMSE,v_ACC
+Full model,1.3602,0.9299,1.462,0.9104
+Without vertical attention,1.4342,0.9222,1.535,0.9011
+Without physics consistency loss,1.4064,0.9246,1.5255,0.9011
+Without multimodal fusion,1.4183,0.9239,1.5312,0.9019
+Without thermodynamics,1.382,0.9278,1.4861,0.9076
+Without static terrain,1.4225,0.9234,1.5218,0.9025
